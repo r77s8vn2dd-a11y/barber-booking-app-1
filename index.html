@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Barbershop Booking App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>💈 Barbershop Booking App</h1>
+      <p class="subtitle">A beginner-friendly demo app using only HTML, CSS, and JavaScript.</p>
+      <p id="status-message" class="status" aria-live="polite"></p>
+
+      <section class="card">
+        <h2>1) Add a Service</h2>
+        <form id="service-form" class="form-grid">
+          <label>
+            Service name
+            <input id="service-name" type="text" placeholder="Haircut" required />
+          </label>
+          <label>
+            Duration (minutes)
+            <input id="service-duration" type="number" min="5" step="5" placeholder="30" required />
+          </label>
+          <button type="submit">Add Service</button>
+        </form>
+        <ul id="services-list"></ul>
+      </section>
+
+      <section class="card">
+        <h2>2) Add a Barber</h2>
+        <form id="barber-form" class="form-grid">
+          <label>
+            Barber name
+            <input id="barber-name" type="text" placeholder="Alex" required />
+          </label>
+          <button type="submit">Add Barber</button>
+        </form>
+        <ul id="barbers-list"></ul>
+      </section>
+
+      <section class="card">
+        <h2>3) Book an Appointment</h2>
+        <form id="booking-form" class="form-grid">
+          <label>
+            Customer name
+            <input id="customer-name" type="text" placeholder="Your name" required />
+          </label>
+
+          <label>
+            Service
+            <select id="booking-service" required></select>
+          </label>
+
+          <label>
+            Barber
+            <select id="booking-barber" required></select>
+          </label>
+
+          <label>
+            Date
+            <input id="booking-date" type="date" required />
+          </label>
+
+          <label>
+            Available time slot
+            <select id="booking-time" required></select>
+          </label>
+
+          <button type="submit">Book Appointment</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Appointments</h2>
+        <ul id="appointments-list"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
